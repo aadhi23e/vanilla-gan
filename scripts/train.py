@@ -162,4 +162,6 @@ def main():
 
 
 if __name__ == "__main__":
+    # python scripts/train.py --dataset mnist --epochs 100 --batch-size 128 --latent-dim 100 --learning-rate 0.0002 --device cuda 
+    # py -3.12 -m vanilla_gan.generate --checkpoint outputs/mnist/checkpoints/latest.pt --count 64 --output outputs/generated/mnist.png
     main()
