@@ -1,0 +1,40 @@
+[project]
+name = "vanilla-gan"
+version = "0.1.0"
+description = "Vanilla GAN implementation using PyTorch"
+readme = "README.md"
+authors = [
+    { name = "aadhi23e", email = "aadhi23e@gmail.com" }
+]
+requires-python = ">=3.12"
+license = { text = "MIT" }
+
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+
+[project.scripts]
+vanilla-gan-train = "vanilla_gan.train:main"
+vanilla-gan-generate = "vanilla_gan.generate:main"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
