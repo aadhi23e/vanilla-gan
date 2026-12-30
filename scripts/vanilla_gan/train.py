@@ -45,7 +45,7 @@ def parse_args():
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=Path("outputs"),
+        default=Path("outputs") / "vanilla_gan",
     )
 
     parser.add_argument(
